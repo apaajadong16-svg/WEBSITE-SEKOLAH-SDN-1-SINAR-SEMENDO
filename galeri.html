@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SD Negeri 1 Sinar Semendo</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Poppins:wght@300;400;600;700&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR SAMA DI SEMUA HALAMAN -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo">SD NEGERI 1 SINAR SEMENDO</div>
+
+    <!-- FIX: tambah ID + class yang dibutuhkan JS -->
+    <ul class="nav-menu" id="navMenu">
+      <li><a class="nav-link" href="index.html">Beranda</a></li>
+      <li><a class="nav-link" href="profil.html">Profil</a></li>
+      <li><a class="nav-link" href="sambutan.html">Sambutan</a></li>
+      <li><a class="nav-link" href="guru.html">Guru</a></li>
+      <li><a class="nav-link" href="galeri.html">Galeri</a></li>
+      <li><a class="nav-link" href="kontak.html">Kontak</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO KECIL -->
+<section class="page-hero">
+  <h1>Galeri Kegiatan</h1>
+  <p>Momen-momen berharga di SD Negeri 1 Sinar Semendo</p>
+</section>
+
+<!-- CONTENT -->
+<section class="section">
+  <div class="container">
+    <div class="galeri-intro">
+      <h2>Kegiatan Sekolah</h2>
+      <p>Dokumentasi berbagai kegiatan pembelajaran, ekstrakurikuler, dan acara sekolah yang telah dilaksanakan.</p>
+    </div>
+    
+    <div class="galeri-filter">
+      <button class="filter-btn active" data-filter="all">Semua</button>
+      <button class="filter-btn" data-filter="akademik">Akademik</button>
+      <button class="filter-btn" data-filter="ekstrakurikuler">Ekstrakurikuler</button>
+      <button class="filter-btn" data-filter="acara">Acara Sekolah</button>
+    </div>
+    
+    <div class="galeri-grid">
+      <div class="galeri-item" data-category="akademik">
+        <img src="https://cdn.antaranews.com/cache/1200x800/2025/11/10/IMG_9515.jpeg">
+        <div class="galeri-overlay">
+          <h3>Kelas Interaktif</h3>
+          <p>Pembelajaran dengan metode modern dan teknologi</p>
+        </div>
+      </div>
+
+      <div class="galeri-item" data-category="ekstrakurikuler">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfmCed1WG362-qOG_6EzNq28r90GTRKCT2Nw&s">
+        <div class="galeri-overlay">
+          <h3>Kegiatan Pramuka</h3>
+          <p>Latihan kepemimpinan dan keterampilan survival</p>
+        </div>
+      </div>
+
+      <div class="galeri-item" data-category="acara">
+        <img src="https://statik.tempo.co/data/2024/07/23/id_1321383/1321383_720.jpg">
+        <div class="galeri-overlay">
+          <h3>Hari Anak Nasional</h3>
+          <p>Perayaan yang meriah dengan berbagai lomba</p>
+        </div>
+      </div>
+
+      <div class="galeri-item" data-category="akademik">
+        <img src="https://smkdwitunggal.sch.id/assets/upload/image/1756871153_f497b921cb3ae76ec3a5.jpg">
+        <div class="galeri-overlay">
+          <h3>Laboratorium IPA</h3>
+          <p>Eksperimen sains yang menarik dan mendidik</p>
+        </div>
+      </div>
+
+      <div class="galeri-item" data-category="ekstrakurikuler">
+        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinmLXdoOfyBI54ROtc8EuvL2Wy2eCeWHNYnK_6VZbVXQoIqi_qsAw-DiRVgQdCVq4WgUR1FF_R81uC9-qo8i1mYQX3j0RVsmZ1xBlQw9NhP4RATdtFxtOJfwDmc6dqZyao2h7x01GV00w/s1600/fls2n-sd-tari.jpg">
+        <div class="galeri-overlay">
+          <h3>Ekstrakurikuler Seni Tari</h3>
+          <p>Mengembangkan kreativitas dan ekspresi diri</p>
+        </div>
+      </div>
+
+      <div class="galeri-item" data-category="acara">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuRTMWNUFuuScPeCUj8y2kC5ZjD75vCN7Oqg&s">
+        <div class="galeri-overlay">
+          <h3>Wisuda Lulusan</h3>
+          <p>Momen bersejarah kelulusan siswa</p>
+        </div>
+      </div>
+
+      <div class="galeri-item" data-category="akademik">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6_QbBjlBYsOfS17WDKsHEW7ncW1FnXEpgUA&s">
+        <div class="galeri-overlay">
+          <h3>Perpustakaan Modern</h3>
+          <p>Tempat belajar yang nyaman dan lengkap</p>
+        </div>
+      </div>
+
+      <div class="galeri-item" data-category="ekstrakurikuler">
+        <img src="https://mitratvlampung.com/asset/foto_berita/IMG-20241125-WA0073.jpg" alt="lomba">
+        <div class="galeri-overlay">
+          <h3>lomba Sekolah</h3>
+          <p>Menjaga kesehatan dan kebugaran siswa</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats-section">
+  <div class="stats-card">1.250+ Alumni</div>
+  <div class="stats-card">350+ Siswa</div>
+  <div class="stats-card">Akreditasi B</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-content">
+    <div class="footer-section">
+      <h3>SD Negeri 1 Sinar Semendo</h3>
+      <p>Membangun Generasi Emas Bangsa melalui pendidikan berkualitas dan berakhlak mulia.</p>
+    </div>
+    <div class="footer-section">
+      <h3>Kontak Kami</h3>
+      <p><i class="fas fa-map-marker-alt"></i> Jl. Darussalam, Pekon Sinar Semendo, Kec. Talang Padang, Kab. Tanggamus, Provinsi Lampung.</p>
+      <p><i class="fas fa-phone"></i> (021) 123-4567</p>
+      <p><i class="fas fa-envelope"></i> info@sdnsinarsemendo.sch.id</p>
+    </div>
+    <div class="footer-section">
+      <h3>Link Cepat</h3>
+      <a href="profil.html">Profil Sekolah</a>
+      <a href="guru.html">Tenaga Pendidik</a>
+      <a href="galeri.html">Galeri Kegiatan</a>
+      <a href="kontak.html">Hubungi Kami</a>
+    </div>
+    <div class="footer-section">
+      <h3>Sosial Media</h3>
+      <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+      <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+      <a href="#"><i class="fab fa-youtube"></i> YouTube</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 SD Negeri 1 Sinar Semendo. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- FIX PENTING: wajib JS jalan -->
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SD Negeri 1 Sinar Semendo</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Poppins:wght@300;400;600;700&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR SAMA DI SEMUA HALAMAN -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo">SD NEGERI 1 SINAR SEMENDO</div>
+
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html" class="nav-link">Beranda</a></li>
+      <li><a href="profil.html" class="nav-link">Profil</a></li>
+      <li><a href="sambutan.html" class="nav-link">Sambutan</a></li>
+      <li><a href="guru.html" class="nav-link">Guru</a></li>
+      <li><a href="galeri.html" class="nav-link">Galeri</a></li>
+      <li><a href="kontak.html" class="nav-link">Kontak</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO KECIL (BIAR SAMA STYLE DENGAN BERANDA) -->
+<section class="page-hero">
+  <h1>Tenaga Pendidik</h1>
+  <p>Kenali Guru dan Staff Pengajar di SD Negeri 1 Sinar Semendo</p>
+</section>
+
+<!-- CONTENT -->
+<section class="section">
+  <div class="container">
+    <div class="guru-intro">
+      <h2>Tim Pengajar Berkualitas</h2>
+      <p>SD Negeri 1 Sinar Semendo memiliki tenaga pendidik yang profesional, berkompeten, dan berdedikasi tinggi dalam mendidik generasi muda bangsa.</p>
+    </div>
+    
+    <div class="guru-grid">
+      <div class="guru-card">
+        <div class="guru-image">
+          <img src="https://www.smaialazhar3.sch.id/wp-content/uploads/2023/08/foto-kepsek-1024x768.jpeg" alt="Dr. H. Ahmad Susanto, M.Pd">
+        </div>
+        <div class="guru-info">
+          <h3>Dr. H. Ahmad Susanto, M.Pd</h3>
+          <p class="guru-position">Kepala Sekolah</p>
+          <p class="guru-desc">Berpengalaman lebih dari 20 tahun di dunia pendidikan dengan fokus pada pengembangan kurikulum dan kepemimpinan sekolah.</p>
+        </div>
+      </div>
+      
+      <div class="guru-card">
+        <div class="guru-image">
+          <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxISEhUSEg8VFRUVFhUVFRUVFRUVFRUVFRYWFxUVFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMtNygtLisBCgoKDg0OFxAQFysdHR0tLS0rLSstLSstKysrLS0tLS0uLSstLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tK//AABEIAQsAvQMBEQACEQEDEQH/xAAaAAACAwEBAAAAAAAAAAAAAAAAAwIEBQEG/8QAPhAAAgECAgYIAwgBAgcBAAAAAAECAxEEIQUSMUFRcSIyYYGRobHBQnLRBhMjM2Ky4fBSFPEkNENzkqLCFv/EABsBAQEBAQEBAQEAAAAAAAAAAAABAgMEBQYH/8QALhEBAQABAwQCAQQABQUAAAAAAAECAwQREiExQQUyURMiYXEUgaHR4TNCQ5Gx/9oADAMBAAIRAxEAPwDyJ+df2UAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFAAAAAAAAAAABKfQwVSfVg327F4sPFr/IbfR++c/rz/APFuOg6z/wAV3v6E5jwZfPbWX3f8v+XKmhKy3RfJ/Ww5jWHzu1y88z+4p1sPOHWg1zWXjsK+jo7vR1vpnKUHpAAFAAAAAAAAAAAAAAABAABQEpuHoSm7RXPguYeXc7vT2+HVnf8Alv4DRMI5vpPi9i5Izcn5DefMa2veMf24tPWSJ3fI55MSf+LM1eKi5rY8uY7+kRqQTLMq1LZeZeGPj9DxecOi+Hwv6G5X3Nj83q6VmOr+7H8+2FUpuLaas0V+s0dfDWxmeF5lRDsAoAAAAAAgAAoAAAACAKAhuFw7nLVXe+CDx73eYbbT68v8o9Lg8PGCsl/PaZ5fhN1us9zncs6em5O0SeHn4V9I4j7talP8xrrbdXkuJ6ttofqfuy8M53pZq0FXnebxNS+Vuk79p9D9DT4+rl15LmGq1KXQqydSN/i6yXFPeefW2mNnOPZvHP8ALSlTsrxd4vYfN8Wy+nThCE75Pb6jwnlR0ng1UX6lsfszUr6Xx3yGW11O/wBb5eckrZNWK/d4ZzPGZY3tXA2AoAAAAAAgCgAAAAAAAlbui6OrBPfLN+y8A/DfMbm6u4snjHsvt7kZfJWqk1Sp3e31b2ImGN1MuG/EQ0Zo1/mT60s/E+zMpjJjPTh081q/6ftY66dEIxWjtZbWOunRFDB61OTpT2POL9Tw7zT5/fHXDtOHcbRt0keLHLlbCZu5uM1i6Yw+ya42fszT9V8BurljdHK+O8ZgfpYAoAAAAAAAAAAAAAABK+QYzvGNr0uG6q5IV/NdXLqzyv8AK7g4Xlfh6nPKpHadP76tn1KT2bnP+D2bbDpx5XJ6ClA9kjlacqZeE5DgODln6UwanHLKSzi+DM5SWcNY1n4eevGzWeakuDW0+TqYdGTqz55ZcLosYqnpDOEl2X8M/Y1w+j8RqdO7w/nswg/ewBQAAAAAAAAAAAAAASpdZc16hy1v+nl/Vejo5RXJCv5pfNXlP7uk5Wz3Li3lFeJiTqzkbi9orDakFHa9rfGTzbPpyemLWvTgzrI52nRga6U6nJQFxOSKsWZ4rXLDxsfu6inum1GXP4X7eB5Nzp9WPLpjVPSEelfk/Y8WC1nVqet0b7bp/wDjI6eI6bbVulq45/i8sSpBxbT2rIj+iaWrjqYTPHxUQ6gKAAAAAAAAAAAAAOx2rmg56v0y/p6Wn/fMV/NcvtTdIVWp06cVdpa74XWUb+Lfcdtnhzbazllx2ToUcZLONRRXdc+pjcI89mdaGHeKi+nW1lyS9EZuc9NY43228LXbWe0xM2riRjcXNZR8faw6k6WVOlip3/4i3Ykl7HSZz2zcMvTPx+Ar6rTqa11vvnw3be0mVxy7LjMohTrOpShN5NxakuEo5NeKZ8bPHpzsejnsqRefc/S3uavhJ5UtKULpTW7J+zMx+m+D3nF/QyvnwzSv1ACgAAAgAAoAAAAAAJ0I3lFdq9Q8u8y6dDUv8V6TCK8rcWvNImXh/OvZ7larVkldrUiu5N28ZHs20/ZCqOkHinSdSFZ66kvwoaqepbNrWXSd/wCs9+GOLzamWXPZoaBdZU4SrTvKbacJW14xv0HK2V7bSamOPprTzyv2j02ASu0cZG8lbFytrPhsLIryX2k/1SlB0ZzkpRd9RqOrO7snrK+rax6MZjw8+dz5XKc6sJK1R1KbjFybz1Z26SjJLpRv/uzlqY4+nbRuXHcYGnaNSPCcmuUlf3Z8vcTjP+3dRi+k+S82voZvhmJwindPY8mYrtp53TymU8xh4mi4ScXu2dq3M0/f7TczX0sdSeyg9ICgACAACgAAAgCgB+AX4kefsw8Hyd42upf4ei0e7yjzJl4fz9r6Nwms5SfxTk/B2Xkj3aPbCRMmvHBrgj0Ts52ieHSQypEMHvMRqouN5APVBcDpKlLnhVwMWrKya1DVqP8AVHzj/D8jx7qdpW8Xnqazb5LwX8nG+FicdphovTGF1oKa2x2/L/BMb6fc+E3f6ep+lfGXj+Kwjb9fAFAAAAAQBQABAABT8A/xI8/UPB8njztc5/De0c+kuyVvO/uMvD8A9Pol5I92l4jObYUT0SONqnpCsl0FnJ+S7SW8N4xHB08tqT7WZjVJq3Urpp2Bxyu4aqpxuu9Gp3Ys4TnGwsIxce+lHm/2s8u4nOLpi85GOXieOtxGCzJWmlQgmrPec+e64242WeXk8dhnTnKHDZyew6zu/fbHczcaOOf/ALIK9YCgACAACgAAAgAbhYtzjbin4Zh4/kNSYbfO38VtU56ta26SUlzi8/J+RZ3wfz6+XpdG1LZcLrzZ7NO9omUbcK+R6OpyuKtjsGpLWTtJ+gsXGq1DRKtfWnHlJv8AdcTEuTlXRcVJWb53z8SWLMluMVC2qKnkVcRkS5LMWLjp3afC7/8AVnn1r+1uMh7DxNxGkiVWnh0cqrM+0uEvFVEs45P5X9GdML6fb+D3U09S6V8ZeP7ebOj9cAoCAACgAAAAACVpaKo/E9+S5LaH5X57dW5TRx9d6tYqm5QUo9aDuua3d6uu8uGXF7+H5u+G1o3EKUVJb0n9f72no0rxzj+DzGqpySyzO8lZqlV05OD1Z0ZX3JNWffc6yVrHS6yf/wBHWX/RVuG/xNyO/wDhsePavU+0GIvd01bhs87k4a/w+HHtewGLrVbSdLVjzv3mLHlynTeF2sjnRl6Qnlbu/vcvM824vbhqM6R5WjaEDNqtCnE5idWCkmmsmrdxZVxyuOUynp4fGYd05yg9zy7VuZ39P6Bs9xNfRx1J7JK9QAAAAAAAAAlCDbSW1u3iHLW1Jp4XO+I3aVPVeqvhiK/nWtq5aupc77Nwivczk5m0IulK3wyd1+mX0Z0wz9nDcwta9uKZ7cMvcZsNxFBT2q505pjlcfCu9Fv4UzcuTrNx+Xaei8+kvEW5VMtb8NKnaEbE8PP5ZmMxRwzy47ukjHrVNZ3/ALzPBll1Zct+EYK7MHK9QpGLVizFGFSAwftLg7pVEs45P5TthX3Pg93+nqXRyvbLx/bzh0froAoAAAAAAgA0NBUdaqv0pvv2L1M5Xs+N85q9G26Z5y7NanG9WouEUL9Y/F+09GR6UlyJn4lVoKC2SWRzlEZU5U7OPSj5pe56dLW4vFZsaGDxcZZ3PdjnKzw1oYiNj0TOcOfQXXxCsZuazFi6Q0gllHNnHPUknduRkSrOTss29p4dTPl0kdVM5ci5h6Ntxm1FhZGaphleQRUKtNSTTWTyNS8GOVxymU8x4nH4Z05uD7u1bjvLy/fbDdTcaMz9+/7VyvaAAAAAAB2Foa7avZ2vsD5/yG9u1wmfT1SvQaDweopO972Xh/uc86/J7/5HPd8cziYp4L/mKq/TH3Ll9I+bJ3cw71K7XHL3Le+C+2zKKZwlaRhK2ReULnhk3dPVfYdMdXLFOEVCstlVNcs/U7zcpwjWo1JLOr5WH+IpYTDR0fib780c8tSkhscLDYp9ysc7kpsMPFGblTg2xOThFoqJJksVIi8uAY+n8Frx1kulHNdq3o64V9T4ne/4fV6cr+3J5Y6P20oCgKAAIlTpuTtFNvsDjq6+GlOrPLify0MDQcJx1utNTslwis2+9pF45lv4flflvlcNxj+lpePd/wBnpMHTtBeJ58rzXw/KnhcsVUXGEH5tHTL/AKcPY0rTtKM1uYwvMsK1aE9aKfE42cVqJTjckEEyhiYR1jkLcFy5GuUJq0r7/GzLKKjw1RO8avc1eP1RvqnuCX+tnD8ynl/lDpLvW1GeiXwcrGHxtOfVkn3+xLhlFWEZ5Th0UdIpdRGoy8lprA/dz1l1ZeT4HaXl+y+H3362n+nl9sf9YzivtcAKnSpOTtFXDhr7nT0Z1amXDTwehZN9PLsXuzNy4fA3nzsn7dCd/wA1srCRhFRirXM88vzurr6mtedS8qWMo2rqW6MNVd7u/Y6TL9nDlw2qOxHnqs2KtjH+qj+2X8nX/wASe2jiKWsmjlLxWlTRdWzlTe1bORvUnsaSZyUOIHLFR24CpyNQLBw7YCM4tiUUq+Bg3ZR6XFZW5s6TO+04Dp1KUUlVcpcHmuXEnMtWJ0tIVE0qlFq++L1l9RdOeqcrlLFRlsefB5PwOfFXgy4Z4VcbhlOLi9/lwZvG8O2hrZ6OpM8fTx+IouEnF7V/bnV+8226w19OamN8mYTByqPJZcfoHn33yWltcfPOXqf7vQ0MAoxslb+7zFy7vxe43OpuM+vOruGlePasmYrhx6TS6V+CIFVaOsm95ZVTwM7xtwyJlAjE07YilPjGpDyUl+1msb+ywaBzWMvHQcKkai5M6495wNOLuro5KnCREdAjJlCWrsoYoWJyOuy2gIznsyXHe+RoOjTUVkv55k55RVpLWm29xb4U3ER2c4+pIR2ph4val7iZUcjRa2S8c/PaOYqlhdKQqSlB9GcXaUXtT912nXLSuPf0xzL2Qxuj4VGm1sJMnq2+81dCWYXtTqdNRXsL3ebLPLLK5ZXm06EG9uS4GazElaMrcV5j00akZBFZEVUh0KrW6Xqb8wPxUOpL/GSfinH/AOjON7cCwQJxNLWViy8BGBqNdB7i5KuSW9GUSjK5BxxChRsBCdXdFXf92lQRo3zk79m7+SocQ4Lq7Cwqtg30ebFVPFvLz8CwiwzJQ0B5/TWBX3insbzTWTusnnyse7b5c48Vzs7qMdPTpdGrSlL/ABlBXUlxa3M1lteq8yp+px5eio07u7PHa3FhuxhVSvfUct90/A1PItU3dXM3sJIiqmPp5KS2pmsaHVJa0L9l/DP2J4oeiAaArYil8S2osqm0Kt0RKnKIRyVVIcDig31slw+oDUktiChsBc66W1lko7aTV3BqL2Npq/JmumzvxWZlLeJVWhlJR4NvuM38tjEO+tyfoVItweS5GSpMDP0zTvC++L8nl9D0bbLjLhnKMWLPdWZXpFkj5bZGJqZW4iKao9GwRDCPrR4Py3DL8qsGRyUboBGHXWg+7ky/yG4eV4xfYiXyGNg5cQOS3Czugpilw8wiEUk77Xx+i3FDEQRq1VFZsScir95OezJcX7I32g09AYaCra0uk4RckpZ9Lc3uSVm+7sOmnemXL8OWrfTdo6UqSlqT6UHk4tXjlbWz8fI5Y7zVtkyvMvpzy0pJzHlpUbV6z3Rk4Qzv0VnfLnbuOmrJjlxHbDK3GckNZSfYzn7ai1Q6keS9DN8rTAFYmnrQkuKf8GsLxlErzMT6lc3oqr3HynWK03eSRr0i8jArwXSct17fz4mvSrRkcuBWru04S3ZxfJ7PM1O8Ibhn1lwk/PNeTJSpyIjqAi2luC8OZsBkYogTi8VGCz2vYt7fYbxx5FenRlJ608uCe7u+pq2TtA5SvlHvZgXcI/u2mtq8XxNYZ9N5ZzxmU4amP01SVP8ACw6jUeSbbcYvZeKvtWR6rq7fjmaf7nnmjlz3vZhSWrG17ve+Le1vvPJbbea9PHHYmurU3yE8kWMP1I8l6Gb5UxAcYHm8XS1ZyXbdcmfT0sucY5VsVJdK3YfO9OsJo9Y0i5VnZGRyEOjYl8kTpSuu3Y+ZFSW8BVenrK3hz3FghRlZyk8otRd3kk8083luR2x0dTOftxrGWeM80yjVhOOtCpGau43hJSSkrNq639JeI1dvnpSXOccphqY5+Hb3OLoIpLaQTT4IAcW99vNiUK1IQ6Vs/wDJ5vue7uNc0QipT7F6kPC1TppGTlJuxUJSu7vdsCuVc2WIVi30S4+Q/DvoR5L0M1aYgOMDB00rVOav7ex7dv8AVzq4pdaR5HUYTrdxqsnSzlbcsyIe5d1trbSSttbb2DHC53id6tsk7sbEfafCQb/G1752ppyz7JZR8z3YfG537WT/AFebLdYTxEaemMRVdqGBkrxc1KvLUi4relFZ9zPXh8bp++b/AKOOW6yviFVKGOqScJ4ynRd7alKKcs4xacX131msnuPZhtcMPrjI5ZauV81CP2cipN14yqyvH7qWJq6l1qvWjKE5KTzV+int7DvMeHPnlp4DBOk6kYRWpKpCaUddRjeEozS14xbt93Tzt8W0+Z8l0dEnPePZteqXu0o0+L7j4b2pxSW4g7cCFSdiyCtShru72bi0XUiACIyAGAuxRXx/UfI1j5gdg3enB/pj6GcvNU5EABi6ehdxfY/Y9Whe1Yp7VonD225hpdLuLUq1hVtfFmaBWd4vjZ8nt9zroZcamNYznONZ+iMJOnTgp0oU6kYxjKSp0tduCUU27uWerfqPaz9JdfSx72yPmzSzt7Rcequs77es3LbteepFd8DzZ/I6U8c11m1yvk3DVbx6HVzVlLUj3wpqMX3o8ep8nn/2zh2x2mM8904U7KytFPbGCUE+aW08We71c/OTvNLCeIZFJZJWPPbb5dI7cgLgDYFWq9Z28S+ILcFZGRK5RxsILgKlIoAFVeHE1/InhI2pxS2KKXgjF8qYgOgUdI0727/Y66d4ZrmI2GI3wrbzcZq/hXkYyHJPVlfc9og64Z6u55r6C1Y7Kl+lE6l4FGk4qySSFpwnZk5RJICQABCtKwEcPDeKLBBxlAgIzYRAo6gKuKnZp8zcnIbo+d6UHxin5Gb5qnJmR0BdVGoiriVkI1VaW03GVzByyM2IfVhrIxGiKM/hl3M15FpPiZ4OXUiDoA2BwoAFVAG00QSALlA2AtsARUCAztNO1OT4J+jOun9oi1or8mn8kfRHPP7Vr0dvIiVwIsCriHkWKqXz7jcRZwjJReRzUmvSuWURo1dzLYLCMjtgOgR1gOXA5YBsQBgcYEJyKOICQRwDN09+TP5ZejOuj94i5o38mn8kfRHPP7Vr0ZJ5kR1MAkWDz+IxLh2ptN3u2uNs+CPddKVOTsPVUrNO6zPPlj03g5XI5MwL0Gc6sSaIpFalfNbSygo1L5byoaRXMwBRZBKwAkBOKA6BCcgFIoYiDpRwIzdOfk1Pll6M66P3iLujvyqfyR9Ec8/tVnhKoIOpkA+ReB5jSWw+nixXdA7Hnsl7HHceYRtSR5GlihLIzQ8y0LAIq07ZosDKc7iwMREdCukAEBRyUhwEtlV1ASIOlHGEZ+mV+FP5ZejOml94i1ot/g0/kj6IxqfetejKpIiMWXhGNpHFuUrJK0W1fbfZ9D26WjxO7Nqhj2d8Vpega1qjg/izXNfwY18ecefwzL3emaPntiDsBZizKp3IrlgFOFtheRK7A6pASUgjrY4EZTHAW3coLEVJASTAAjjYGfpmVqU/lfodNL7xKfoiX4NP5I/tRjU+9a9LFXYSIzcfilGGra7llb3PRo6fN5ZrPo0XY9qEYqO3IkVhaUm4xk07PKKay2u/sdsJy5Z9nqvs5phYind2U02nFX3O1/NHg3Gj0ZdvDenn1RrNHlbShIBsWRUyAYVywBYAsEQlI0IgdsB2xAIK6gAI4wM/TSvSmv0y9DppXjKJfFP0M/wKXyQ/ajOp97/bXqLVQzEec0s/xeSR79v9GFqjJWO3Ar14mY08t9oti+f2X1PRpuGqZoCTVKMk2neWadntJrTm2VNLw95h3eKvwXofIy+1ehNGVMiAxGaJBXAADkiogUdQAAEABJgcKOAU9IdSXJ+hrDyl9u6B/wCXpf8Abh+1E1fvk16i7IzEeX0rJurLssu6x9HQ+kYWsNsOo//Z" alt="Siti Nurhaliza, S.Pd">
+        </div>
+        <div class="guru-info">
+          <h3>Siti Nurhaliza, S.Pd</h3>
+          <p class="guru-position">Wakil Kepala Sekolah</p>
+          <p class="guru-desc">Spesialis dalam pengembangan siswa berbakat dan memiliki sertifikasi guru profesional.</p>
+        </div>
+      </div>
+      
+      <div class="guru-card">
+        <div class="guru-image">
+          <img src="https://awsimages.detik.net.id/community/media/visual/2023/11/26/galih-sulistyaningra_169.mpo?w=600&q=90" alt="Maya Sari, S.Pd">
+        </div>
+        <div class="guru-info">
+          <h3>Maya Sari, S.Pd</h3>
+          <p class="guru-position">Guru Kelas 1</p>
+          <p class="guru-desc">Ahli dalam pendidikan anak usia dini dengan metode pembelajaran yang menyenangkan dan interaktif.</p>
+        </div>
+      </div>
+      
+      <div class="guru-card">
+        <div class="guru-image">
+          <img src="https://sdntanggeran.sch.id/media_library/employees/3f9891547bf488c79f59c5ed8418e261.jpg" alt="Budi Santoso, S.Pd">
+        </div>
+        <div class="guru-info">
+          <h3>Budi Santoso, S.Pd</h3>
+          <p class="guru-position">Guru Matematika</p>
+          <p class="guru-desc">Pemenang kompetisi guru matematika tingkat nasional dengan pengalaman mengajar 15 tahun.</p>
+        </div>
+      </div>
+      
+      <div class="guru-card">
+        <div class="guru-image">
+          <img src="https://www.kabarsunda.com/media/2025/11/happy-young-hijab-woman-holding-pen-clipboard-isolated_XMXQN.jpg" alt="Lina Marlina, S.Pd">
+        </div>
+        <div class="guru-info">
+          <h3>Lina Marlina, S.Pd</h3>
+          <p class="guru-position">Guru Bahasa Indonesia</p>
+          <p class="guru-desc">Spesialis sastra dan bahasa dengan pendekatan pembelajaran yang kreatif dan inspiratif.</p>
+        </div>
+      </div>
+      
+      <div class="guru-card">
+        <div class="guru-image">
+          <img src="https://www.quipper.com/id/blog/wp-content/uploads/2022/12/pexels-yan-krukov-8617763.jpg" alt="Rudi Hartono, S.Pd">
+        </div>
+        <div class="guru-info">
+          <h3>Rudi Hartono, S.Pd</h3>
+          <p class="guru-position">Guru IPA</p>
+          <p class="guru-desc">Ahli biologi dengan laboratorium mini yang digunakan untuk eksperimen menarik siswa.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS (sama dengan beranda) -->
+<section class="stats-section">
+  <div class="stats-card">1.250+ Alumni</div>
+  <div class="stats-card">350+ Siswa</div>
+  <div class="stats-card">Akreditasi B</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-content">
+    <div class="footer-section">
+      <h3>SD Negeri 1 Sinar Semendo</h3>
+      <p>Membangun Generasi Emas Bangsa melalui pendidikan berkualitas dan berakhlak mulia.</p>
+    </div>
+    <div class="footer-section">
+      <h3>Kontak Kami</h3>
+      <p><i class="fas fa-map-marker-alt"></i> Jl. Darussalam, Pekon Sinar Semendo, Kec. Talang Padang, Kab. Tanggamus, Provinsi Lampung.</p>
+      <p><i class="fas fa-phone"></i> (021) 123-4567</p>
+      <p><i class="fas fa-envelope"></i> info@sdnsinarsemendo.sch.id</p>
+    </div>
+    <div class="footer-section">
+      <h3>Link Cepat</h3>
+      <a href="profil.html">Profil Sekolah</a>
+      <a href="guru.html">Tenaga Pendidik</a>
+      <a href="galeri.html">Galeri Kegiatan</a>
+      <a href="kontak.html">Hubungi Kami</a>
+    </div>
+    <div class="footer-section">
+      <h3>Sosial Media</h3>
+      <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+      <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+      <a href="#"><i class="fab fa-youtube"></i> YouTube</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 SD Negeri 1 Sinar Semendo. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="./script.js"></script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SD Negeri 1 Sinar Semendo</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Poppins:wght@300;400;600;700&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR SAMA DI SEMUA HALAMAN -->
+<nav class="navbar">
+  <div class="nav-container">
+    <div class="logo">SD NEGERI 1 SINAR SEMENDO</div>
+
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html" class="nav-link">Beranda</a></li>
+      <li><a href="profil.html" class="nav-link">Profil</a></li>
+      <li><a href="sambutan.html" class="nav-link">Sambutan</a></li>
+      <li><a href="guru.html" class="nav-link">Guru</a></li>
+      <li><a href="galeri.html" class="nav-link">Galeri</a></li>
+      <li><a href="kontak.html" class="nav-link">Kontak</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO KECIL (BIAR SAMA STYLE DENGAN BERANDA) -->
+<section class="page-hero">
+  <h1>Hubungi Kami</h1>
+  <p>Kami siap membantu dan menjawab pertanyaan Anda</p>
+</section>
+
+<!-- CONTENT -->
+<section class="section">
+  <div class="container">
+    <div class="kontak-content">
+      <div class="kontak-info">
+        <h2>Informasi Kontak</h2>
+        <div class="info-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <div>
+            <h3>Alamat</h3>
+            <p>Jl. Pendidikan No. 123<br>Kelurahan Sinar Semendo<br>Kecamatan Sinar Semendo<br>Kabupaten tanggamus<br>Sumatera Selatan 12345</p>
+          </div>
+        </div>
+        
+        <div class="info-item">
+          <i class="fas fa-phone"></i>
+          <div>
+            <h3>Telepon</h3>
+            <p>(021) 123-4567<br>(021) 123-4568</p>
+          </div>
+        </div>
+        
+        <div class="info-item">
+          <i class="fas fa-envelope"></i>
+          <div>
+            <h3>Email</h3>
+            <p>info@sdnsinarsemendo.sch.id<br>kepsek@sdnsinarsemendo.sch.id</p>
+          </div>
+        </div>
+        
+        <div class="info-item">
+          <i class="fas fa-clock"></i>
+          <div>
+            <h3>Jam Operasional</h3>
+            <p>Senin - Jumat: 07:00 - 15:00<br>Sabtu: 07:00 - 12:00<br>Minggu: Tutup</p>
+          </div>
+        </div>
+        
+        <div class="map-container">
+            <h3>Lokasi Sekolah</h3>
+            <iframe
+              src="https://www.google.com/maps?q=Sekolah+Dasar+Negeri+Sinar+Semendo+Sumatera+Selatan&output=embed"
+              width="100%"
+              height="300"
+              style="border:0; border-radius:10px;"
+              loading="lazy"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      <div class="kontak-form">
+        <h2>Kirim Pesan</h2>
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="nama">Nama Lengkap</label>
+            <input type="text" id="nama" name="nama" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="telepon">Nomor Telepon</label>
+            <input type="tel" id="telepon" name="telepon">
+          </div>
+          
+          <div class="form-group">
+            <label for="subjek">Subjek</label>
+            <input type="text" id="subjek" name="subjek" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="pesan">Pesan</label>
+            <textarea id="pesan" name="pesan" rows="5" required></textarea>
+          </div>
+          
+          <button type="submit" class="submit-btn">Kirim Pesan</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS (sama dengan beranda) -->
+<section class="stats-section">
+  <div class="stats-card">1.250+ Alumni</div>
+  <div class="stats-card">350+ Siswa</div>
+  <div class="stats-card">Akreditasi B</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-content">
+    <div class="footer-section">
+      <h3>SD Negeri 1 Sinar Semendo</h3>
+      <p>Membangun Generasi Emas Bangsa melalui pendidikan berkualitas dan berakhlak mulia.</p>
+    </div>
+    <div class="footer-section">
+      <h3>Kontak Kami</h3>
+      <p><i class="fas fa-map-marker-alt"></i> Jl. Darussalam, Pekon Sinar Semendo, Kec. Talang Padang, Kab. Tanggamus, Provinsi Lampung.</p>
+      <p><i class="fas fa-phone"></i> (021) 123-4567</p>
+      <p><i class="fas fa-envelope"></i> info@sdnsinarsemendo.sch.id</p>
+    </div>
+    <div class="footer-section">
+      <h3>Link Cepat</h3>
+      <a href="profil.html">Profil Sekolah</a>
+      <a href="guru.html">Tenaga Pendidik</a>
+      <a href="galeri.html">Galeri Kegiatan</a>
+      <a href="kontak.html">Hubungi Kami</a>
+    </div>
+    <div class="footer-section">
+      <h3>Sosial Media</h3>
+      <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+      <a href="#"><i class="fab fa-instagram"></i> Instagram</a>
+      <a href="#"><i class="fab fa-youtube"></i> YouTube</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 SD Negeri 1 Sinar Semendo. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="./script.js"></script>
+</body>
+</html>
